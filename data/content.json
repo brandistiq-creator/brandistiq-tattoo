@@ -1,0 +1,120 @@
+{
+ "site": {
+  "title": "BrandistiQ tattoo – privremene tetovaže",
+  "metaDesc": "Privremene tattoo naljepnice bez igle. Odaberi motiv, naruči i plati karticom.",
+  "brand": "BrandistiQ tattoo",
+  "heroTitle": "Tattoo bez igle. Bez žaljenja.",
+  "heroText": "Privremene tattoo naljepnice u detaljnom, elegantnom dizajnu. Zalijepi, pritisni, uživaj u izgledu.",
+  "btn1": "Pogledaj kolekciju",
+  "btn2": "Kako se koristi",
+  "heroVideo": "uploads/hero.mp4",
+  "heroPoster": "uploads/hero-poster.jpg",
+  "strip": [
+   "Sigurno kartično plaćanje",
+   "Nanosi se za par minuta",
+   "Bez igle i bez trajnih posljedica",
+   "Brza dostava"
+  ],
+  "collTitle": "Odaberi svoj motiv",
+  "collLead": "Dodirni fotografiju za detalje, zatim naruči i plati karticom.",
+  "howTitle": "Kako se nanosi",
+  "howLead": "Tri koraka, manje od pet minuta.",
+  "steps": [
+   {
+    "title": "Pripremi kožu",
+    "text": "Očisti i dobro osuši mjesto nanošenja. Ne koristi ulje ni losion."
+   },
+   {
+    "title": "Pritisni naljepnicu",
+    "text": "Skini prozirni film, stavi motiv na kožu i pritisni vlažnom spužvom oko 30 sekundi."
+   },
+   {
+    "title": "Polako skini podlogu",
+    "text": "Odlijepi papir i pusti da se motiv osuši. Gotovo."
+   }
+  ],
+  "faqTitle": "Česta pitanja",
+  "faq": [
+   {
+    "q": "Kako plaćam?",
+    "a": "Na stranici proizvoda odabereš „Naruči i plati”. Otvara se sigurna stranica za kartično plaćanje."
+   },
+   {
+    "q": "Koliko dugo traje tattoo?",
+    "a": "Naljepnica je privremena. Trajanje ovisi o mjestu nanošenja i njezi kože."
+   },
+   {
+    "q": "Kako se uklanja?",
+    "a": "Utrljaj dječje ulje ili micelarnu vodu pa nježno obriši."
+   },
+   {
+    "q": "Kada stiže narudžba?",
+    "a": "Dostavu potvrđujemo nakon uplate, na adresu koju upišeš prilikom plaćanja."
+   }
+  ],
+  "footerText": "Privremene tattoo naljepnice.",
+  "email": "info@brandistiq.hr",
+  "instagram": "@brandistiq.tattoo",
+  "copyright": "© 2026 BrandistiQ tattoo. Sva prava pridržana.",
+  "secureNote": "Plaćanje se obavlja na sigurnoj stranici za kartice.",
+  "orderBtn": "Naruči i plati karticom"
+ },
+ "products": [
+  {
+   "id": "srce",
+   "name": "Srce s ružama",
+   "price": "7,90 €",
+   "tag": "Bestseller",
+   "img": "uploads/proizvod-1.jpg",
+   "pay": "",
+   "desc": "Ukrasno srce od ruža i viticâ s privjescima. Dolazi kao motiv za trbuh ili donji dio leđa.",
+   "list": [
+    "Fini crni detalji",
+    "Dobro stoji uz nakit za pupak",
+    "Jedna naljepnica u pakiranju"
+   ]
+  },
+  {
+   "id": "leptir",
+   "name": "Leptir s privjeskom",
+   "price": "6,90 €",
+   "tag": "",
+   "img": "uploads/proizvod-2.jpg",
+   "pay": "",
+   "desc": "Leptir s dugim ukrasnim privjeskom. Najljepše izgleda između lopatica.",
+   "list": [
+    "Simetričan, istaknut dizajn",
+    "Za leđa, vrat ili rame",
+    "Jedna naljepnica u pakiranju"
+   ]
+  },
+  {
+   "id": "set",
+   "name": "Set: leptir i ruže",
+   "price": "12,90 €",
+   "tag": "Set",
+   "img": "uploads/proizvod-3.jpg",
+   "pay": "",
+   "desc": "Dva motiva koja se nadopunjuju: leptir na gornjem dijelu leđa i ruže na donjem.",
+   "list": [
+    "Dva motiva po povoljnijoj cijeni",
+    "Savršen poklon",
+    "Cjelovit izgled leđa"
+   ]
+  },
+  {
+   "id": "ruze",
+   "name": "Ruže s lišćem",
+   "price": "6,90 €",
+   "tag": "",
+   "img": "uploads/proizvod-4.jpg",
+   "pay": "",
+   "desc": "Vertikalni niz ruža s lišćem i ukrasnim završetkom. Idealno za donji dio leđa.",
+   "list": [
+    "Realističan sjenčani izgled",
+    "Izdužen oblik prati liniju kralježnice",
+    "Jedna naljepnica u pakiranju"
+   ]
+  }
+ ]
+}
